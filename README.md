@@ -1,2 +1,4 @@
-# ismail-zdemir27
-oryantasyon ödevi
+İsmail ÖZDEMİR 250541109
+https://youtu.be/OVUzzITo6iA
+
+YAZILIM MÜHENDİSLİĞİ ORYANTASYON ÖDEVİ
